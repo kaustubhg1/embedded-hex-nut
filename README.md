@@ -35,10 +35,17 @@ For an M3 nut measuring **5.5 × 2.3 mm**, the default clearances of **0.4 mm ac
 
 ## Examples
 
-![Cutaway of a captive nut in a printed part](captive-nut-cutaway.png)
+### Captive nut cutaway
 
-- [Nut insertion layer](pause-and-insert.png)
-- [45° and 60° chamfer comparison](inner-chamfer-angles.png)
+![Cross-section of a printed part showing the hex nut seated under the tapered pocket roof](captive-nut-cutaway.png)
+
+### Pause and insert
+
+![Open hex pocket at the insertion layer with the nut positioned above it](pause-and-insert.png)
+
+### 45° and 60° inner chamfers
+
+![Side-by-side pocket cross-sections showing the difference between 45° and 60° inner chamfers](inner-chamfer-angles.png)
 
 Open **Parameter diagram** in the plugin dialog for labeled cross-section and across-flats views.
 
