@@ -1,0 +1,30 @@
+{
+  "entry": "add-pockets",
+  "design": "coupon.sc",
+  "params": {
+    "holes": [
+      {
+        "type": "edge",
+        "body": "Test coupon",
+        "index": 15
+      }
+    ],
+    "across_flats": 6.8,
+    "nut_thickness": 2.7,
+    "top_clearance": 1.8,
+    "bottom_clearance": 3,
+    "rim_chamfer": 0
+  },
+  "expect": {
+    "reply": {
+      "result": {
+        "pockets": 1,
+        "pocket_across_flats_mm": 7.2,
+        "pocket_depth_mm": 2.9
+      }
+    },
+    "model": {
+      "body_count": 1
+    }
+  }
+}

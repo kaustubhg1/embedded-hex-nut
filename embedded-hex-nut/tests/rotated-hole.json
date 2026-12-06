@@ -1,0 +1,33 @@
+{
+  "entry": "add-pockets",
+  "design": "rotated-coupon.sc",
+  "params": {
+    "holes": [
+      {
+        "type": "edge",
+        "body": "Test coupon",
+        "index": 4,
+        "point": [
+          12.805104482406673,
+          11.036195599464206,
+          3.2415152014704627
+        ]
+      }
+    ]
+  },
+  "expect": {
+    "reply": {
+      "result": {
+        "pockets": 1,
+        "pocket_across_flats_mm": 5.9,
+        "pocket_depth_mm": 2.5
+      }
+    },
+    "model": {
+      "body_count": 1,
+      "total": {
+        "volume_mm3": 9297.016643231671
+      }
+    }
+  }
+}

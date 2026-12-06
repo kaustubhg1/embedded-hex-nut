@@ -1,0 +1,29 @@
+{
+  "entry": "add-pockets",
+  "design": "coupon.sc",
+  "params": {
+    "holes": [
+      {
+        "type": "edge",
+        "body": "Test coupon",
+        "index": 4
+      },
+      {
+        "type": "edge",
+        "body": "Test coupon",
+        "index": 5
+      }
+    ],
+    "top_clearance": 2.4
+  },
+  "expect": {
+    "reply": {
+      "result": {
+        "pockets": 2
+      }
+    },
+    "model": {
+      "body_count": 1
+    }
+  }
+}

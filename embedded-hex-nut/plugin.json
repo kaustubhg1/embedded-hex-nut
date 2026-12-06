@@ -1,0 +1,144 @@
+{
+  "id": "embedded-hex-nut",
+  "name": "Embedded Hex Nut",
+  "version": "1.1.0",
+  "description": "Creates a captive hex-nut pocket with an adjustable inner chamfer inside a straight through-hole.",
+  "capabilities": [
+    "commands@0.1"
+  ],
+  "runtime": {
+    "module": "embedded-hex-nut.wasm",
+    "commands": [
+      "model.edges",
+      "model.faces",
+      "inspect.classify_points",
+      "inspect.measure",
+      "sketch.create",
+      "sketch.line",
+      "sketch.constraint.fix",
+      "sketch.finish",
+      "solid.extrude",
+      "solid.cone"
+    ],
+    "entries": [
+      {
+        "name": "add-pockets",
+        "effect": "edit",
+        "input_schema": {
+          "type": "object",
+          "required": [
+            "holes"
+          ],
+          "x-solidcraft-field-order": "declared",
+          "properties": {
+            "parameter_guide": {
+              "type": "string",
+              "title": "Parameter diagram",
+              "default": "section",
+              "description": "Open to view the pocket cross-section or across-flats fit.",
+              "oneOf": [
+                {
+                  "const": "section",
+                  "title": "Pocket cross-section",
+                  "x-solidcraft-image": "diagrams/cross-section.png"
+                },
+                {
+                  "const": "flats",
+                  "title": "Width across flats",
+                  "x-solidcraft-image": "diagrams/across-flats.png"
+                }
+              ]
+            },
+            "holes": {
+              "type": "array",
+              "title": "Hole rims",
+              "description": "Pick the circular rim on the top side of each straight through-hole.",
+              "minItems": 1,
+              "maxItems": 12,
+              "x-solidcraft-selection": {
+                "version": 1,
+                "accept": [
+                  "edge"
+                ]
+              }
+            },
+            "across_flats": {
+              "type": "number",
+              "title": "Width Across Flats (AF)",
+              "default": 5.5,
+              "minimum": 0.5,
+              "unit": "mm",
+              "description": "Measure the nut between two opposite flat faces."
+            },
+            "nut_thickness": {
+              "type": "number",
+              "title": "Nut thickness",
+              "default": 2.3,
+              "minimum": 0.2,
+              "unit": "mm"
+            },
+            "fit_clearance": {
+              "type": "number",
+              "title": "Outer Edge Clearance",
+              "default": 0.4,
+              "minimum": 0,
+              "unit": "mm",
+              "description": "Total extra width across the pocket flats. 0.4 mm adds 0.2 mm per side when centered."
+            },
+            "axial_clearance": {
+              "type": "number",
+              "title": "Thickness clearance (total)",
+              "default": 0.2,
+              "minimum": 0,
+              "unit": "mm"
+            },
+            "top_clearance": {
+              "type": "number",
+              "title": "Nut Depth from Rim",
+              "default": 2,
+              "minimum": 0.2,
+              "unit": "mm",
+              "description": "Straight bore length from the selected rim to the start of the inner chamfer. The nut pocket begins below the chamfer."
+            },
+            "inner_chamfer_angle": {
+              "type": "number",
+              "title": "Inner Chamfer Angle",
+              "default": 45,
+              "minimum": 15,
+              "maximum": 75,
+              "unit": "deg",
+              "description": "Measure from the flat print layer. A larger angle makes the chamfer taller and steeper."
+            },
+            "bottom_clearance": {
+              "type": "number",
+              "title": "Minimum Bottom Wall",
+              "default": 2,
+              "minimum": 0.2,
+              "unit": "mm",
+              "description": "Minimum material thickness below the hex pocket, measured along the hole axis to the opposite rim."
+            },
+            "rim_chamfer": {
+              "type": "number",
+              "title": "Rim chamfer",
+              "default": 0.25,
+              "minimum": 0,
+              "unit": "mm"
+            }
+          }
+        },
+        "slots": [
+          {
+            "kind": "ribbon",
+            "name": "Model"
+          }
+        ]
+      }
+    ],
+    "limits": {
+      "fuel": 1000000000,
+      "memory_mib": 32,
+      "deadline_ms": 10000,
+      "host_calls": 256
+    }
+  }
+}

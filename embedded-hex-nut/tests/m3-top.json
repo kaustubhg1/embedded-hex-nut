@@ -1,0 +1,26 @@
+{
+  "entry": "add-pockets",
+  "design": "coupon.sc",
+  "params": {
+    "holes": [
+      {
+        "type": "edge",
+        "body": "Test coupon",
+        "index": 4
+      }
+    ]
+  },
+  "expect": {
+    "reply": {
+      "result": {
+        "pockets": 1,
+        "pocket_across_flats_mm": 5.9,
+        "pocket_depth_mm": 2.5,
+        "inner_chamfer_angle_deg": 45
+      }
+    },
+    "model": {
+      "body_count": 1
+    }
+  }
+}

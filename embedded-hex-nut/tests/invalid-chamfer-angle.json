@@ -1,0 +1,18 @@
+{
+  "entry": "add-pockets",
+  "design": "coupon.sc",
+  "params": {
+    "holes": [
+      {
+        "type": "edge",
+        "body": "Test coupon",
+        "index": 4
+      }
+    ],
+    "inner_chamfer_angle": 90
+  },
+  "expect": {
+    "error": "invalid_input",
+    "message": "15 to 75"
+  }
+}

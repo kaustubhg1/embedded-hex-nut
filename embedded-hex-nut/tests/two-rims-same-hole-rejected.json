@@ -1,0 +1,22 @@
+{
+  "entry": "add-pockets",
+  "design": "coupon.sc",
+  "params": {
+    "holes": [
+      {
+        "type": "edge",
+        "body": "Test coupon",
+        "index": 4
+      },
+      {
+        "type": "edge",
+        "body": "Test coupon",
+        "index": 14
+      }
+    ]
+  },
+  "expect": {
+    "error": "invalid_input",
+    "message": "only one side"
+  }
+}

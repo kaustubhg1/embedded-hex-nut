@@ -1,0 +1,32 @@
+{
+  "entry": "add-pockets",
+  "design": "coupon.sc",
+  "params": {
+    "holes": [
+      {
+        "type": "edge",
+        "body": "Test coupon",
+        "index": 4
+      }
+    ],
+    "inner_chamfer_angle": 60
+  },
+  "expect": {
+    "reply": {
+      "result": {
+        "pockets": 1,
+        "pocket_across_flats_mm": 5.9,
+        "pocket_depth_mm": 2.5,
+        "inner_chamfer_angle_deg": 60,
+        "holes": [
+          {
+            "wall_from_opposite_rim_mm": 2.8683091015204347
+          }
+        ]
+      }
+    },
+    "model": {
+      "body_count": 1
+    }
+  }
+}

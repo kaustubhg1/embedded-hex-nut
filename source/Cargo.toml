@@ -1,0 +1,17 @@
+[package]
+name = "embedded-hex-nut"
+version = "1.1.0"
+edition = "2021"
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+wit-bindgen = "0.58"
+
+[profile.release]
+opt-level = "s"
+lto = true
+strip = true

@@ -1,0 +1,1 @@
+{"expect":{"reply":{"result":{"pockets":1}},"model":{"body_count":1}},"design":"large-coupon.sc","params":{"holes":[{"index":4,"body":"Large coupon","type":"edge","point":[23.60962407163145,14.021810459157724,10.0]}]},"entry":"add-pockets"}

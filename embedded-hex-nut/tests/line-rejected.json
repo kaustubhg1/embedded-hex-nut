@@ -1,0 +1,17 @@
+{
+  "entry": "add-pockets",
+  "design": "coupon.sc",
+  "params": {
+    "holes": [
+      {
+        "type": "edge",
+        "body": "Test coupon",
+        "index": 16
+      }
+    ]
+  },
+  "expect": {
+    "error": "invalid_input",
+    "message": "full circular rim"
+  }
+}

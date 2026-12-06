@@ -1,0 +1,18 @@
+{
+  "entry": "add-pockets",
+  "design": "coupon.sc",
+  "params": {
+    "holes": [
+      {
+        "type": "edge",
+        "body": "Test coupon",
+        "index": 4
+      }
+    ],
+    "bottom_clearance": 5
+  },
+  "expect": {
+    "error": "invalid_input",
+    "message": "These settings need"
+  }
+}
